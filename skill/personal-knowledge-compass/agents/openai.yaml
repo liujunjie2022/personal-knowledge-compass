@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Knowledge Compass"
+  short_description: "Turn local knowledge assets into a shareable life map"
+  default_prompt: "Use $personal-knowledge-compass to scan my knowledge assets, build a collaboration plan, and create a shareable personal profile."
